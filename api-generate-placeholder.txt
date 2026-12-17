@@ -1,0 +1,1 @@
+The API route lives at app/api/generate/route.ts.
